@@ -1,0 +1,187 @@
+   * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e3a8a,
+    #2563eb
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+}
+
+.container {
+  width: 90%;
+  max-width: 950px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(15px);
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+
+  color: white;
+
+  margin-bottom: 30px;
+
+  font-size: 36px;
+}
+
+h2 {
+  text-align: center;
+
+  color: white;
+
+  margin-top: 35px;
+
+  margin-bottom: 15px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+input,
+select {
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  background: rgba(255, 255, 255, 0.2);
+
+  color: white;
+
+  outline: none;
+}
+
+input::placeholder {
+  color: #e5e7eb;
+}
+
+select option {
+  color: black;
+}
+
+button {
+  padding: 14px;
+
+  background: linear-gradient(
+    to right,
+    #06b6d4,
+    #3b82f6
+  );
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.03);
+
+  background: linear-gradient(
+    to right,
+    #0284c7,
+    #2563eb
+  );
+}
+
+.message {
+  text-align: center;
+
+  color: #86efac;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+
+  margin-top: 20px;
+
+  border-collapse: collapse;
+
+  overflow: hidden;
+
+  border-radius: 12px;
+}
+
+th {
+  background: rgba(255, 255, 255, 0.3);
+
+  color: white;
+
+  padding: 14px;
+}
+
+td {
+  padding: 14px;
+
+  text-align: center;
+
+  color: white;
+
+  background: rgba(255, 255, 255, 0.12);
+}
+
+tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+@media screen and (max-width: 768px) {
+
+  .container {
+    width: 100%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
